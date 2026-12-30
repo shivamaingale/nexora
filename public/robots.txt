@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nexora.example/sitemap.xml
+Sitemap: https://nexora-three-steel-29.vercel.app/sitemap.xml
